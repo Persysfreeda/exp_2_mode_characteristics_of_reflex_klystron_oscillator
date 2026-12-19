@@ -90,6 +90,8 @@ As the bunches pass back through the resonator grids they interact with the gap 
 8. After the experiment, switch off the mains and return all knobs to their minimum positions before leaving the bench.
 9. If the mains supply fails mid-experiment, return to the initial condition — all knobs at minimum — and switch off the main switches.
 10. Do not increase the repeller voltage beyond −70 V; it should stay between −70 V and 270 V.
+## result 
+<img width="1280" height="551" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (2)" src="https://github.com/user-attachments/assets/8ba2e65c-03d3-4938-96e7-bed7bc8bf363" />
 
 ## Conclusion
 
